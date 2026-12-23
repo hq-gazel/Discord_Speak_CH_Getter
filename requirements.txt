@@ -3,4 +3,4 @@
 pypresence==4.6.1
 
 # --- dev (テスト用。lib 純関数は pypresence 非依存なのでどの Python でも可) ---
-pytest==8.3.4
+pytest==9.0.3
